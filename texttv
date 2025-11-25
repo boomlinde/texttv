@@ -14,19 +14,19 @@ spanstop = re.compile(r'</[A-Za-z0-9]+>')
 span = re.compile(r'<span class="([^"]+)"(?: style="[^"]*background: url\([^)]+\)[^"]*")?>')
 
 attribcols = {
-    'Y': '33',   # yellow
-    'G': '32',   # green
-    'B': '34',   # blue
-    'C': '36',   # cyan
-    'W': '37',   # white
-    'R': '30',   # red
-    'bgY': '43', # background yellow
-    'bgG': '42', # background green
-    'bgB': '44', # background blue
-    'bgC': '46', # background cyan
-    'bgW': '47', # background white
-    'bgR': '40', # background red
-    'DH': '1',   # underline/double height
+    'Y': '33',     # yellow
+    'G': '32',     # green
+    'B': '34',     # blue
+    'C': '36',     # cyan
+    'W': '37',     # white
+    'R': '30',     # red
+    'bgY': '103',  # bright yellow background
+    'bgG': '42',   # background green
+    'bgB': '44',   # background blue
+    'bgC': '46',   # background cyan
+    'bgW': '107',  # bright white background
+    'bgR': '101',  # bright red background
+    'DH': '1',     # underline/double height
 }
 
 def replacecol(page, attribl):
